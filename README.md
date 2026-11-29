@@ -1,7 +1,10 @@
-# Thực Hành Deep Learning
+# Thực Hành Học Máy / Deep Learning
 
-| Lab | Bài tập trên lớp | Bài tập về nhà (BTVN) |
-| :--- | :--- | :--- |
-| **LAB 01** | [Thư mục](./LAB_01/TrenLop) | [Thư mục](./LAB_01/BTVN) |
-| **LAB 02** | [Thư mục](./LAB_02/TrenLop) | [Thư mục](./LAB_02/BTVN) |
-| **LAB 03** | [Thư mục](./LAB_03/TrenLop) | [Thư mục](./LAB_03/BTVN) |
+- **Sinh viên:** Trương Đặng Gia Lập
+- **MSSV:** 2001230436
+
+| Lab | Chủ đề | Bài tập trên lớp | Bài tập về nhà (BTVN) |
+| :--- | :--- | :--- | :--- |
+| **LAB 01** | Hồi quy (Linear & Logistic Regression) | [Thư mục](./LAB_01/TrenLop) | [Thư mục](./LAB_01/BTVN) |
+| **LAB 02** | Phân lớp (KNN & SVM) | [Thư mục](./LAB_02/TrenLop) | [Thư mục](./LAB_02/BTVN) |
+| **LAB 03** | Phân lớp (Naïve Bayes & Decision Tree) | [Thư mục](./LAB_03/TrenLop) | [Thư mục](./LAB_03/BTVN) |
