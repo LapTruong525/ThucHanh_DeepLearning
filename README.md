@@ -9,3 +9,4 @@
 | **LAB 02** | Phân lớp (KNN & SVM) | [Thư mục](./LAB_02/TrenLop) | [Thư mục](./LAB_02/BTVN) |
 | **LAB 03** | Phân lớp (Naïve Bayes & Decision Tree) | [Thư mục](./LAB_03/TrenLop) | [Thư mục](./LAB_03/BTVN) |
 | LAB 04 | Chủ đề bài học tuần 4 | [Thư mục](LAB_04/BTTL) | [Thư mục](LAB_04/BTVN) |
+| **LAB 06** | Học tăng cường (MDP & Q-Learning) | [Thư mục](./LAB_06/BTTL) | [Thư mục](./LAB_06/BTVN) |
